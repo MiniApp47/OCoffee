@@ -658,6 +658,40 @@ setTimeout(showPromoPopup, 350);
       image: "CategFrozen.png", // Ton image de catégorie Weed
 
       products: [
+           {
+          id: "Dulce De Uva",
+          flag: "🇲🇦",
+          name: "Dulce De Uva 🇲🇦🍇",
+          farm: "🌾 No Farm 🌾",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductDUV.jpg",
+          video: "",
+          description:
+            " 🍇❄️ DULCE DE UVA — FROZEN PREMIUM ❄️🍇\n\nUne sélection Frozen à l'identité fruitée, douce et gourmande. Dulce De Uva évoque un univers aromatique inspiré des raisins mûrs, des baies sucrées et des desserts aux fruits rouges. 🇲🇦✨\n\n👃 Profil aromatique :\n🍇 Raisin noir et fruits rouges\n🍬 Douceur candy fruitée\n🍦 Fond légèrement crémeux\n🌿 Nuances végétales subtiles\n🌸 Petite touche florale\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fruitée dominée par les raisins, accompagnée de nuances sucrées et crémeuses. L'ensemble rappelle un dessert aux fruits rouges, gourmand et raffiné. 🍇🍬\n\n❄️ Texture & présentation :\n💎 Sélection Frozen premium\n🧊 Univers frais et fruité\n🇲🇦 Inspiration marocaine\n✨ Signature douce et gourmande\n🔥 Identité aromatique expressive\n\n🏆 Le verdict :\nUne Frozen élégante qui associe douceur fruitée, nuances crémeuses et profondeur aromatique dans un univers gourmand. 🍇❄️🔥",
+          tarifs: [
+              { weight: '5G', price: 70.00 },
+              { weight: '10G', price: 120.00 },
+              { weight: '25G', price: 250.00 },
+                  ],
+        },
+         {
+          id: "GMO 🧄🧅⛽️",
+          flag: "🇲🇦",
+          name: "GMO 🧄🧅⛽️",
+          farm: "🌾 No Farm 🌾",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductGM.jpg",
+          video: "",
+          description:
+            " 🧄🧅 GMO — FROZEN PREMIUM ❄️🧄\n\nUne sélection Frozen à l'identité puissante, résineuse et aromatique. GMO se distingue par un profil gassy et terreux, avec des nuances végétales et une texture soignée. Une signature expressive pour les amateurs de profils plus lourds et caractériels. 🇲🇦✨\n\n👃 Profil aromatique :\n🧄 Notes d’ail et d’oignon\n🌿 Fond végétal et terreux\n🔥 Nuances résineuses intenses\n❄️ Fraîcheur aromatique marquée\n🍋 Petite touche citronnée\n\n🌈 Signature aromatique :\nUn profil imaginé autour d’une ouverture gassy et résineuse, suivie de notes terreuses et végétales. Des nuances plus fraîches et légèrement citronnées viennent compléter l’ensemble, pour une identité à la fois puissante et expressive. 🧄🧅\n\n❄️ Texture & présentation :\n💎 Sélection Frozen premium\n🧊 Univers frais et résineux\n🇲🇦 Inspiration marocaine\n✨ Signature aromatique intense\n🔥 Identité gassy et caractéristique\n\n🏆 Le verdict :\nUne Frozen puissante et expressive, qui associe gassy, terreux et résineux dans une identité aromatique très marquée. 🧄🧅⛽️❄️",
+          tarifs: [
+              { weight: '5G', price: 70.00 },
+              { weight: '10G', price: 120.00 },
+              { weight: '25G', price: 250.00 },
+                  ],
+        },
          {
           id: "SuperBoof 🇲🇦",
           flag: "🇲🇦",
