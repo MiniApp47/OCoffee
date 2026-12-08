@@ -10,18 +10,18 @@ document.addEventListener("DOMContentLoaded", function () {
   const loader = document.getElementById("page-loader");
 
   // --- NOTIFICATION PROMO O’COFFEE ---
-const promoPopup = document.getElementById("promo-popup");
-const promoClose = document.getElementById("promo-popup-close");
-let promoPopupTimeout;
+  const promoPopup = document.getElementById("promo-popup");
+  const promoClose = document.getElementById("promo-popup-close");
+  let promoPopupTimeout;
 
-function hidePromoPopup() {
+  function hidePromoPopup() {
     if (!promoPopup) return;
 
     promoPopup.classList.remove("show");
     clearTimeout(promoPopupTimeout);
-}
+  }
 
-function showPromoPopup() {
+  function showPromoPopup() {
     if (!promoPopup) return;
 
     clearTimeout(promoPopupTimeout);
@@ -29,11 +29,11 @@ function showPromoPopup() {
 
     // Disparaît automatiquement après 8 secondes
     promoPopupTimeout = setTimeout(hidePromoPopup, 8000);
-}
+  }
 
-if (promoClose) {
+  if (promoClose) {
     promoClose.addEventListener("click", hidePromoPopup);
-}
+  }
 
   // 1. On lance l'animation de la barre après un tout petit délai
   setTimeout(() => {
@@ -54,7 +54,7 @@ if (promoClose) {
         // Affiche la page Home par défaut
         document.getElementById("page-home").classList.add("active");
         // Affiche l’offre après le chargement
-setTimeout(showPromoPopup, 350);
+        setTimeout(showPromoPopup, 350);
       }, 500); // Attend la fin du fondu
     }
   }, 2600); // 2600ms = 2.5s d'animation + 0.1s de délai
@@ -71,7 +71,7 @@ setTimeout(showPromoPopup, 350);
   ];
 
   // --- DONNÉES DE L'APPLICATION (O'COFFEE) ---
- const appData = [
+  const appData = [
     // ============================================================
     // CATEGORIE 1 : HOLLANDE 🌿
     // ============================================================
@@ -83,7 +83,6 @@ setTimeout(showPromoPopup, 350);
       image: "CategHo.png", // Ton image de catégorie Weed
 
       products: [
-  
         {
           id: "🧠🍀AMNESIA CORE CUT 🍀🧠",
           flag: "🇳🇱",
@@ -142,41 +141,43 @@ setTimeout(showPromoPopup, 350);
             { weight: "50G", price: 200.0 },
             { weight: "100G", price: 350.0 },
           ],
-        }, 
-         {
-                    id: 'BLUE LOBSTER 🦞💙',
-                    flag: '🇺🇸',
-                    name: 'BLUE LOBSTER 🦞💙',
-                    farm: '🌾 WEST COAST MOUSSE',
-                    promoEligible: true,
-                    type: 'JauneUsa',
-                    image: 'ProductBlueL.png', 
-                    video: 'VideoBlueL.mov',
-                    description: 'Une variété lourde qui mélange parfaitement le côté fruité sucré et le gaz puissant typique des grosses génétiques US 🇺🇸🔥\n Le Blue Lobster en jaune mousseux envoie un profil très riche avec une fumée épaisse et ultra savoureuse 😮‍💨💨\n\n 👃 Profil aromatique :\n Dès l’ouverture, t’as une grosse odeur berry sucrée avec des notes crémeuses et un fond bien gassy ⛽️🫐🍬\n Le tout accompagné d’une petite touche marine/funky typique du Blue Lobster qui lui donne une vraie identité premium.\n\n 👅 Goût :\n En bouche c’est hyper gras et intense 🔥\n Tu sens les fruits bleus sucrés, une crème légère et surtout une finition diesel/gaz qui reste collée au palais longtemps 😵‍💫💨\n Très complexe et très propre à la combustion.\n\n 💥 Effets :\n Défonce lourde et euphorique au début avant de laisser place à une relaxation profonde 🧠💥\n Parfait pour les amateurs de produits qui cognent vraiment fort tout en gardant un goût incroyable.\n⭐️ Texture mousseuse premium\n⭐️ Très gros terps US\n⭐️ Fumée épaisse et savoureuse\n⭐️ Effet puissant et longue durée 🦞🔥',
-                    tarifs: [
-                        { weight: '9G', price: 50.00 },
-                        { weight: '25G', price: 120.00 },
-                        { weight: '50G', price: 200.00 },
-                        { weight: '100G', price: 350.00 },
-                    ]
-                },
-         {
-                    id: 'White truffle 🍄',
-                    flag: '🇺🇸',
-                    name: 'White truffle 🍄',
-                    farm: '🌾 WEST COAST MOUSSE',
-                    promoEligible: true,
-                    type: '3xFiltre',
-                    image: 'ProductWT.jpg',
-                    video:'VideoWT.mp4',
-                      description: '🍄🤍 WHITE TRUFFLE — WEST COAST MOUSSE 🤍🍄\n\n Une mousse premium au profil profond, crémeux et raffiné. White Truffle se distingue par son mélange de notes terreuses, boisées et légèrement gazeuses, accompagné d’une douceur gourmande qui apporte beaucoup de rondeur à l’ensemble. 🇺🇸🔥\n\n 👃 Profil aromatique :\n 🍄 Notes terreuses et boisées\n 🌰 Noisette et fruits à coque\n 🍦 Fond crémeux et vanillé\n 🌿 Légère touche végétale\n ⛽ Finition gazeuse discrète\n\n 👅 Goût :\n En bouche, l’attaque est ronde et crémeuse, avec des saveurs de noisette grillée et de sous-bois. Une douceur légèrement vanillée apparaît ensuite, avant de laisser place à une finale plus profonde, terreuse et gassy qui reste longtemps sur le palais. 😮‍💨🍄\n\n 💛 Texture & qualité :\n ☁️ Mousseuse et homogène\n 🤲 Souple et facile à travailler\n ✨ Profil aromatique riche\n 🔥 Fumée dense et savoureuse\n 💎 Finition premium West Coast\n\n 🏆 Le verdict :\n White Truffle est une sélection élégante et pleine de caractère, idéale pour les amateurs de profils crémeux, terreux et légèrement gazeux. Une mousse raffinée qui change des saveurs fruitées classiques. 🍄🤍⛽🔥',
-                      tarifs: [
-                        { weight: '9G', price: 50.00 },
-                        { weight: '25G', price: 120.00 },
-                        { weight: '50G', price: 200.00 },
-                        { weight: '100G', price: 350.00 },
-                    ]
-                },
+        },
+        {
+          id: "BLUE LOBSTER 🦞💙",
+          flag: "🇺🇸",
+          name: "BLUE LOBSTER 🦞💙",
+          farm: "🌾 WEST COAST MOUSSE",
+          promoEligible: true,
+          type: "JauneUsa",
+          image: "ProductBlueL.png",
+          video: "VideoBlueL.mov",
+          description:
+            "Une variété lourde qui mélange parfaitement le côté fruité sucré et le gaz puissant typique des grosses génétiques US 🇺🇸🔥\n Le Blue Lobster en jaune mousseux envoie un profil très riche avec une fumée épaisse et ultra savoureuse 😮‍💨💨\n\n 👃 Profil aromatique :\n Dès l’ouverture, t’as une grosse odeur berry sucrée avec des notes crémeuses et un fond bien gassy ⛽️🫐🍬\n Le tout accompagné d’une petite touche marine/funky typique du Blue Lobster qui lui donne une vraie identité premium.\n\n 👅 Goût :\n En bouche c’est hyper gras et intense 🔥\n Tu sens les fruits bleus sucrés, une crème légère et surtout une finition diesel/gaz qui reste collée au palais longtemps 😵‍💫💨\n Très complexe et très propre à la combustion.\n\n 💥 Effets :\n Défonce lourde et euphorique au début avant de laisser place à une relaxation profonde 🧠💥\n Parfait pour les amateurs de produits qui cognent vraiment fort tout en gardant un goût incroyable.\n⭐️ Texture mousseuse premium\n⭐️ Très gros terps US\n⭐️ Fumée épaisse et savoureuse\n⭐️ Effet puissant et longue durée 🦞🔥",
+          tarifs: [
+            { weight: "9G", price: 50.0 },
+            { weight: "25G", price: 120.0 },
+            { weight: "50G", price: 200.0 },
+            { weight: "100G", price: 350.0 },
+          ],
+        },
+        {
+          id: "White truffle 🍄",
+          flag: "🇺🇸",
+          name: "White truffle 🍄",
+          farm: "🌾 WEST COAST MOUSSE",
+          promoEligible: true,
+          type: "3xFiltre",
+          image: "ProductWT.jpg",
+          video: "VideoWT.mp4",
+          description:
+            "🍄🤍 WHITE TRUFFLE — WEST COAST MOUSSE 🤍🍄\n\n Une mousse premium au profil profond, crémeux et raffiné. White Truffle se distingue par son mélange de notes terreuses, boisées et légèrement gazeuses, accompagné d’une douceur gourmande qui apporte beaucoup de rondeur à l’ensemble. 🇺🇸🔥\n\n 👃 Profil aromatique :\n 🍄 Notes terreuses et boisées\n 🌰 Noisette et fruits à coque\n 🍦 Fond crémeux et vanillé\n 🌿 Légère touche végétale\n ⛽ Finition gazeuse discrète\n\n 👅 Goût :\n En bouche, l’attaque est ronde et crémeuse, avec des saveurs de noisette grillée et de sous-bois. Une douceur légèrement vanillée apparaît ensuite, avant de laisser place à une finale plus profonde, terreuse et gassy qui reste longtemps sur le palais. 😮‍💨🍄\n\n 💛 Texture & qualité :\n ☁️ Mousseuse et homogène\n 🤲 Souple et facile à travailler\n ✨ Profil aromatique riche\n 🔥 Fumée dense et savoureuse\n 💎 Finition premium West Coast\n\n 🏆 Le verdict :\n White Truffle est une sélection élégante et pleine de caractère, idéale pour les amateurs de profils crémeux, terreux et légèrement gazeux. Une mousse raffinée qui change des saveurs fruitées classiques. 🍄🤍⛽🔥",
+          tarifs: [
+            { weight: "9G", price: 50.0 },
+            { weight: "25G", price: 120.0 },
+            { weight: "50G", price: 200.0 },
+            { weight: "100G", price: 350.0 },
+          ],
+        },
         {
           id: "Papaya",
           flag: "🇺🇸",
@@ -206,7 +207,7 @@ setTimeout(showPromoPopup, 350);
           promoEligible: true,
           type: "JauneUsa",
           image: "ProductGe.jpg",
-                    video: "VideoMS.mov",
+          video: "VideoMS.mov",
           description:
             "👹🍦 MONSTER CALI-MOUSSE — GELATO 🍦👹\n\n Une mousse jaune ultra gourmande qui met en avant tout le caractère crémeux et fruité de la célèbre Gelato. Dès l’ouverture, elle dévoile un parfum riche, sucré et moderne, avec une vraie identité Cali. 🇺🇸🔥\n\n 👃 Profil aromatique :\n 🍦 Crème glacée et vanille douce\n 🍓 Fruits rouges sucrés\n 🍊 Agrumes légèrement acidulés\n 🍬 Notes de bonbon\n ⛽ Fond gazeux discret\n\n 👅 Goût :\n En bouche, l’attaque est douce et crémeuse, accompagnée de saveurs fruitées rappelant les fruits rouges et les agrumes sucrés. La finale devient légèrement gazeuse et laisse un arrière-goût gourmand façon dessert. 😮‍💨🍦\n\n 💛 Texture :\n ☁️ Mousseuse et aérée\n 🤲 Facile à travailler\n ✨ Parfum intense dès l’ouverture\n 🔥 Combustion régulière\n\n 🏆 Le verdict :\n Une Cali-Mousse gourmande et équilibrée, idéale pour les amateurs de profils crémeux, fruités et légèrement gassy. Une valeur sûre signée Monster Cali-Mousse. 👹🍦🔥",
           tarifs: [
@@ -227,7 +228,7 @@ setTimeout(showPromoPopup, 350);
           promoEligible: true,
           type: "JauneUsa",
           image: "ProductC.jpg",
-                    video: "VideoMS.mov",
+          video: "VideoMS.mov",
           description:
             "👹🍒 MONSTER CALI-MOUSSE — CHERRY PIE 🥧👹\n\n Une mousse jaune au profil dessert intense, dominée par la cerise sucrée et les notes pâtissières. Cherry Pie mélange gourmandise fruitée, douceur crémeuse et petite touche gazeuse pour une identité riche et reconnaissable. 🇺🇸🔥\n\n 👃 Profil aromatique :\n 🍒 Cerise mûre et fruits rouges\n 🥧 Pâte sucrée et biscuit\n 🍦 Crème douce et vanillée\n 🌿 Légère note terreuse\n ⛽ Fond gazeux subtil\n\n 👅 Goût :\n L’attaque rappelle une tarte à la cerise avec une belle douceur fruitée. Elle évolue ensuite vers des notes de pâte sucrée, de crème et de vanille, avant une finition légèrement terreuse et gassy qui reste longtemps en bouche. 😮‍💨🍒\n\n 💛 Texture :\n ☁️ Mousseuse et souple\n 🤲 Facile à effriter\n ✨ Riche en arômes\n 🔥 Fumée dense et savoureuse\n\n 🏆 Le verdict :\n Une Cali-Mousse très gourmande, pensée pour les amateurs de cerise, de profils pâtissiers et de saveurs dessert. Cherry Pie porte parfaitement la signature Monster Cali-Mousse. 👹🍒🥧🔥",
           tarifs: [
@@ -248,7 +249,7 @@ setTimeout(showPromoPopup, 350);
           promoEligible: true,
           type: "JauneUsa",
           image: "ProductTC.jpg",
-                    video: "VideoMS.mov",
+          video: "VideoMS.mov",
           description:
             "👹🍊 MONSTER CALI-MOUSSE — TROPICANA CHERRY 🍒👹\n\n Une mousse jaune fruitée et explosive qui combine la douceur de la cerise avec la fraîcheur intense des agrumes. Tropicana Cherry développe un profil coloré, sucré et acidulé, parfaitement adapté aux amateurs de saveurs modernes. 🇺🇸🔥\n\n 👃 Profil aromatique :\n 🍒 Cerise sucrée et fruits rouges\n 🍊 Orange fraîche et zestée\n 🍋 Agrumes acidulés\n 🍬 Bonbon fruité\n 🌸 Petite touche florale\n\n 👅 Goût :\n En bouche, une vague de cerise et d’orange sucrée arrive dès la première bouffée. Les agrumes apportent ensuite une fraîcheur légèrement acidulée, tandis qu’une douceur candy et florale équilibre parfaitement l’ensemble. 😮‍💨🍊\n\n 💛 Texture :\n ☁️ Mousseuse et légère\n ✨ Profil aromatique très expressif\n 🤲 Facile à travailler\n 🔥 Fumée douce et parfumée\n\n 🏆 Le verdict :\n Une Cali-Mousse vive, fruitée et rafraîchissante, avec un équilibre parfait entre cerise sucrée et agrumes pétillants. Une sélection pleine de caractère signée Monster Cali-Mousse. 👹🍒🍊🔥",
           tarifs: [
@@ -269,7 +270,7 @@ setTimeout(showPromoPopup, 350);
           promoEligible: true,
           type: "JauneUsa",
           image: "ProductPB.jpg",
-                    video: "VideoMS.mov",
+          video: "VideoMS.mov",
           description:
             "👹🥜 MONSTER CALI-MOUSSE — PEANUT BUTTER 🥜👹\n\n Une mousse jaune au profil gourmand et original, inspirée des saveurs riches du beurre de cacahuète. Elle mélange des notes crémeuses, grillées et légèrement salées avec un fond terreux et gazeux typique des grosses sélections US. 🇺🇸🔥\n\n 👃 Profil aromatique :\n 🥜 Cacahuète grillée\n 🧈 Beurre crémeux\n 🍪 Biscuit et pâte sucrée\n 🌿 Fond terreux\n ⛽ Légère touche de gaz\n\n 👅 Goût :\n L’attaque est ronde et crémeuse, avec une saveur de cacahuète grillée et de biscuit. Elle évolue progressivement vers des notes plus terreuses et légèrement gazeuses, laissant une finale riche et persistante sur le palais. 😮‍💨🥜\n\n 💛 Texture :\n ☁️ Mousseuse et souple\n 🤲 Facile à travailler\n ✨ Profil gourmand très marqué\n 🔥 Fumée épaisse et savoureuse\n\n 🏆 Le verdict :\n Une Cali-Mousse différente des profils fruités classiques, destinée aux amateurs de saveurs crémeuses, grillées et gassy. Une sélection originale et pleine de caractère. 👹🥜🧈🔥",
           tarifs: [
@@ -290,7 +291,7 @@ setTimeout(showPromoPopup, 350);
           promoEligible: true,
           type: "JauneUsa",
           image: "ProductRS.jpg",
-                    video: "VideoMS.mov",
+          video: "VideoMS.mov",
           description:
             "👹🏎️ MONSTER CALI-MOUSSE — RS 11 🏎️👹\n\n Une mousse jaune inspirée de la célèbre RS11, connue pour son profil candy, fruité et crémeux accompagné d’une belle touche gazeuse. Une sélection moderne, riche en arômes et immédiatement reconnaissable. 🇺🇸🔥\n\n 👃 Profil aromatique :\n 🍬 Bonbon fruité\n 🍓 Fruits rouges et baies\n 🍦 Crème vanillée\n 🌸 Notes florales légères\n ⛽ Fond gazeux et terreux\n\n 👅 Goût :\n En bouche, RS11 commence par une douceur candy très marquée, accompagnée de fruits rouges sucrés. Des notes crémeuses et florales apparaissent ensuite, avant une finale gassy plus profonde qui apporte du relief et une belle longueur en bouche. 😮‍💨🍬\n\n 💛 Texture :\n ☁️ Mousseuse et aérée\n 🤲 Souple et facile à effriter\n ✨ Terpènes riches et expressifs\n 🔥 Fumée dense et parfumée\n\n 🏆 Le verdict :\n Une Cali-Mousse premium au profil candy-gas parfaitement équilibré. RS11 conviendra aux amateurs de saveurs fruitées, crémeuses et puissantes, avec une vraie identité West Coast. 👹🏎️🍬🔥",
           tarifs: [
@@ -303,7 +304,6 @@ setTimeout(showPromoPopup, 350);
             },
           ],
         },
-       
       ],
     },
     {
@@ -314,65 +314,65 @@ setTimeout(showPromoPopup, 350);
       image: "CategDouble.png", // Ton image de catégorie Weed
 
       products: [
-           {
-  id: 'Double Static ',
-  flag: '🇲🇦',
-  name: 'Double Static ⚡️',
-  farm: '✈️ Fly farm',
-  promoEligible: true,
-  type: 'STATIC',
-  image: 'ProductDS.png',
-  video: 'VideoDS.mp4',
-  variantTitle: 'Saveurs Frozen ❄️ :',
-                            jars: [
-                                { name: 'Calippo', emoji: '💀', colorClass: 'style-purple' },
-                                { name: 'GASTRO-pop', emoji: '🍊', colorClass: 'style-orange' },
-                                { name: 'RNBOW x FRBDN', emoji: '🌈', colorClass: 'style-red' },
-                            ],
-  description:
-    " ⚡️ DOUBLE STATIC — FLY FARM ✈️🧤\n\nUne sélection Double Static au profil aromatique intense, fruité et résineux. Double Static évoque un mélange de saveurs sucrées, acidulées et légèrement gassy, offrant une expérience premium pour les amateurs de résines marocaines. 🇲🇦✨\n\n👃 Profil aromatique :\n🍬 Notes sucrées et candy\n🍊 Agrumes frais et zestés\n🌿 Fond végétal et résineux\n❄️ Nuances glacées et mentholées\n🔥 Finition aromatique puissante\n\n👅 Signature aromatique :\nUn profil imaginé autour d’une ouverture sucrée et fruitée, avec des touches acidulées et un fond résineux qui apporte profondeur et caractère. ⚡️🍬\n\n🧤 Présentation :\n💎 Double Static Sift\n✈️ Collection Fly Farm\n🇲🇦 Origine indiquée : Maroc\n❄️ Identité fraîche et fruitée\n\n🏆 Le verdict :\nUne identité qui combine intensité aromatique, richesse fruitée et finition résineuse. Double Static est une sélection premium pour les connaisseurs à la recherche d’une expérience unique. ⚡️🧤🇲🇦",
-  tarifs: [
-    { weight: '5G', price: 80.00 },
-    { weight: '10G', price: 150.00 },
-  ]
-},  
-           {
-  id: 'Pineaple',
-  flag: '🇲🇦',
-  name: 'Pineaple 🍍🌴',
-  farm: '🎻 MOZART FARM',
-  promoEligible: true,
-  type: 'STATIC',
-  image: 'ProductPEE.jpg',
-  video: 'VideoPE.mp4',
-  description:
-    "🍍🌴 PINEAPLE — MOZART FARM 🎻🧤\n\nUne sélection Static Sift inspirée d'un univers tropical, sucré et ensoleillé. Pineaple évoque l'ananas bien mûr, les fruits exotiques et une douceur gourmande qui rappelle les vacances sous les tropiques. 🇲🇦✨\n\n👃 Profil aromatique :\n🍍 Ananas mûr\n🥭 Fruits tropicaux\n🍬 Nuances de bonbon fruité\n🍯 Douceur légèrement miellée\n🌿 Fond végétal discret\n\n👅 Signature aromatique :\nUn profil imaginé autour de l'ananas sucré, accompagné de nuances acidulées et d'une rondeur exotique rappelant les fruits jaunes. 🍍🥭\n\n🧤 Présentation :\n💎 Static Sift\n🎻 Collection Mozart Farm\n🇲🇦 Origine indiquée : Maroc\n🌴 Identité tropicale et fruitée\n\n🏆 Le verdict :\nUne identité exotique et lumineuse, entièrement construite autour de l'ananas et des fruits tropicaux. 🍍🌴✨",
-  tarifs: [
-    { weight: '3G', price: 50.00 },
-    { weight: '10G', price: 140.00 },
-    { weight: '25G', price: 250.00 },
-    { weight: '50G', price: 450.00 },
-  ]
-},     
         {
-  id: 'Gush mint',
-  flag: '🇲🇦',
-  name: 'Gush Mint 🍃❄️',
-  farm: '🎻 MOZART FARM',
-  promoEligible: true,
-  type: 'STATIC',
-  image: 'ProductGMTT.jpg',
-  video: 'VideoGMT.mp4',
-  description:
-    "🍃❄️ GUSH MINT — MOZART FARM 🎻🧤\n\nUne sélection Static Sift à l'univers aromatique frais, végétal et crémeux. Gush Mint s'inspire de l'association entre la fraîcheur de la menthe et des notes plus douces, évoquant une gourmandise mentholée. 🇲🇦✨\n\n👃 Profil aromatique :\n🌱 Menthe fraîche\n🍦 Nuances crémeuses et vanillées\n🍬 Douceur sucrée discrète\n🌿 Touches végétales\n❄️ Finition aromatique rafraîchissante\n\n👅 Signature aromatique :\nUn contraste imaginé entre une ouverture mentholée et une douceur crémeuse, presque pâtissière, qui apporte de la rondeur à l'ensemble. 🍃🍦\n\n🧤 Présentation :\n💎 Static Sift\n🎻 Collection Mozart Farm\n🇲🇦 Origine indiquée : Maroc\n❄️ Identité fraîche et crémeuse\n\n🏆 Le verdict :\nUne identité qui marie fraîcheur végétale et notes gourmandes, autour d'un thème menthe et crème. 🍃❄️✨",
-  tarifs: [
-    { weight: '3G', price: 50.00 },
-    { weight: '10G', price: 140.00 },
-    { weight: '25G', price: 250.00 },
-    { weight: '50G', price: 450.00 },
-  ]
-}, 
-         {
+          id: "Double Static ",
+          flag: "🇲🇦",
+          name: "Double Static ⚡️",
+          farm: "✈️ Fly farm",
+          promoEligible: true,
+          type: "STATIC",
+          image: "ProductDS.png",
+          video: "VideoDS.mp4",
+          variantTitle: "Saveurs Frozen ❄️ :",
+          jars: [
+            { name: "Calippo", emoji: "💀", colorClass: "style-purple" },
+            { name: "GASTRO-pop", emoji: "🍊", colorClass: "style-orange" },
+            { name: "RNBOW x FRBDN", emoji: "🌈", colorClass: "style-red" },
+          ],
+          description:
+            " ⚡️ DOUBLE STATIC — FLY FARM ✈️🧤\n\nUne sélection Double Static au profil aromatique intense, fruité et résineux. Double Static évoque un mélange de saveurs sucrées, acidulées et légèrement gassy, offrant une expérience premium pour les amateurs de résines marocaines. 🇲🇦✨\n\n👃 Profil aromatique :\n🍬 Notes sucrées et candy\n🍊 Agrumes frais et zestés\n🌿 Fond végétal et résineux\n❄️ Nuances glacées et mentholées\n🔥 Finition aromatique puissante\n\n👅 Signature aromatique :\nUn profil imaginé autour d’une ouverture sucrée et fruitée, avec des touches acidulées et un fond résineux qui apporte profondeur et caractère. ⚡️🍬\n\n🧤 Présentation :\n💎 Double Static Sift\n✈️ Collection Fly Farm\n🇲🇦 Origine indiquée : Maroc\n❄️ Identité fraîche et fruitée\n\n🏆 Le verdict :\nUne identité qui combine intensité aromatique, richesse fruitée et finition résineuse. Double Static est une sélection premium pour les connaisseurs à la recherche d’une expérience unique. ⚡️🧤🇲🇦",
+          tarifs: [
+            { weight: "5G", price: 80.0 },
+            { weight: "10G", price: 150.0 },
+          ],
+        },
+        {
+          id: "Pineaple",
+          flag: "🇲🇦",
+          name: "Pineaple 🍍🌴",
+          farm: "🎻 MOZART FARM",
+          promoEligible: true,
+          type: "STATIC",
+          image: "ProductPEE.jpg",
+          video: "VideoPE.mp4",
+          description:
+            "🍍🌴 PINEAPLE — MOZART FARM 🎻🧤\n\nUne sélection Static Sift inspirée d'un univers tropical, sucré et ensoleillé. Pineaple évoque l'ananas bien mûr, les fruits exotiques et une douceur gourmande qui rappelle les vacances sous les tropiques. 🇲🇦✨\n\n👃 Profil aromatique :\n🍍 Ananas mûr\n🥭 Fruits tropicaux\n🍬 Nuances de bonbon fruité\n🍯 Douceur légèrement miellée\n🌿 Fond végétal discret\n\n👅 Signature aromatique :\nUn profil imaginé autour de l'ananas sucré, accompagné de nuances acidulées et d'une rondeur exotique rappelant les fruits jaunes. 🍍🥭\n\n🧤 Présentation :\n💎 Static Sift\n🎻 Collection Mozart Farm\n🇲🇦 Origine indiquée : Maroc\n🌴 Identité tropicale et fruitée\n\n🏆 Le verdict :\nUne identité exotique et lumineuse, entièrement construite autour de l'ananas et des fruits tropicaux. 🍍🌴✨",
+          tarifs: [
+            { weight: "3G", price: 50.0 },
+            { weight: "10G", price: 140.0 },
+            { weight: "25G", price: 250.0 },
+            { weight: "50G", price: 450.0 },
+          ],
+        },
+        {
+          id: "Gush mint",
+          flag: "🇲🇦",
+          name: "Gush Mint 🍃❄️",
+          farm: "🎻 MOZART FARM",
+          promoEligible: true,
+          type: "STATIC",
+          image: "ProductGMTT.jpg",
+          video: "VideoGMT.mp4",
+          description:
+            "🍃❄️ GUSH MINT — MOZART FARM 🎻🧤\n\nUne sélection Static Sift à l'univers aromatique frais, végétal et crémeux. Gush Mint s'inspire de l'association entre la fraîcheur de la menthe et des notes plus douces, évoquant une gourmandise mentholée. 🇲🇦✨\n\n👃 Profil aromatique :\n🌱 Menthe fraîche\n🍦 Nuances crémeuses et vanillées\n🍬 Douceur sucrée discrète\n🌿 Touches végétales\n❄️ Finition aromatique rafraîchissante\n\n👅 Signature aromatique :\nUn contraste imaginé entre une ouverture mentholée et une douceur crémeuse, presque pâtissière, qui apporte de la rondeur à l'ensemble. 🍃🍦\n\n🧤 Présentation :\n💎 Static Sift\n🎻 Collection Mozart Farm\n🇲🇦 Origine indiquée : Maroc\n❄️ Identité fraîche et crémeuse\n\n🏆 Le verdict :\nUne identité qui marie fraîcheur végétale et notes gourmandes, autour d'un thème menthe et crème. 🍃❄️✨",
+          tarifs: [
+            { weight: "3G", price: 50.0 },
+            { weight: "10G", price: 140.0 },
+            { weight: "25G", price: 250.0 },
+            { weight: "50G", price: 450.0 },
+          ],
+        },
+        {
           id: "La Bomba x Spriter 💣",
           flag: "🇺🇸",
           name: "La Bomba x Spriter 💣",
@@ -382,7 +382,7 @@ setTimeout(showPromoPopup, 350);
           image: "ProductKBS.jpg",
           video: "VideoKBS.mp4",
           description:
-              "💣🧤 LA BOMBA x SPRITER — STATIC SIFT 🧤💣\n\nUne sélection Static au profil explosif, aromatique et ultra travaillé. La Bomba x Spriter mélange une base puissante et résineuse avec une touche fruitée, gazeuse et légèrement sucrée qui lui donne une vraie identité premium. 🇺🇸🔥\n\n👃 Profil aromatique :\n💣 Notes puissantes et résineuses\n🍬 Touche candy légèrement sucrée\n🍋 Agrumes frais et zestés\n⛽ Fond gassy bien présent\n🌿 Finition végétale propre\n\n👅 Goût :\nEn bouche, La Bomba x Spriter développe une attaque intense, avec un mélange de notes fruitées, gazeuses et résineuses. Le profil reste riche et long en bouche, avec une finale propre, lourde et très aromatique. 😮‍💨💣\n\n🧤 Texture & qualité :\n💎 Static Sift soigneusement travaillé\n🤲 Texture premium et agréable à manipuler\n🌈 Belle conservation des terpènes\n☁️ Fumée dense et savoureuse\n🔥 Profil puissant et bien équilibré\n\n🏆 Le verdict :\nUne Static de caractère, pensée pour les amateurs de profils forts, gassy et fruités. La Bomba x Spriter combine intensité, gourmandise et finition premium dans une sélection qui porte bien son nom. 💣🧤🔥",
+            "💣🧤 LA BOMBA x SPRITER — STATIC SIFT 🧤💣\n\nUne sélection Static au profil explosif, aromatique et ultra travaillé. La Bomba x Spriter mélange une base puissante et résineuse avec une touche fruitée, gazeuse et légèrement sucrée qui lui donne une vraie identité premium. 🇺🇸🔥\n\n👃 Profil aromatique :\n💣 Notes puissantes et résineuses\n🍬 Touche candy légèrement sucrée\n🍋 Agrumes frais et zestés\n⛽ Fond gassy bien présent\n🌿 Finition végétale propre\n\n👅 Goût :\nEn bouche, La Bomba x Spriter développe une attaque intense, avec un mélange de notes fruitées, gazeuses et résineuses. Le profil reste riche et long en bouche, avec une finale propre, lourde et très aromatique. 😮‍💨💣\n\n🧤 Texture & qualité :\n💎 Static Sift soigneusement travaillé\n🤲 Texture premium et agréable à manipuler\n🌈 Belle conservation des terpènes\n☁️ Fumée dense et savoureuse\n🔥 Profil puissant et bien équilibré\n\n🏆 Le verdict :\nUne Static de caractère, pensée pour les amateurs de profils forts, gassy et fruités. La Bomba x Spriter combine intensité, gourmandise et finition premium dans une sélection qui porte bien son nom. 💣🧤🔥",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -391,22 +391,20 @@ setTimeout(showPromoPopup, 350);
           ],
         },
         {
-  id: 'Olive Double Static 🫒',
-  flag: '🇲🇦',
-  name: 'Olive Double Static 🫒',
-  farm: "🌾 No Farm 🌾",
-  promoEligible: true,
-  type: 'STATIC',
-  image: 'ProductODS.png',
-  video: 'VideoODS.mp4',
-  description:
-    "🫒🧤 OLIVE DOUBLE STATIC — PREMIUM 🧤🫒\n\nUne sélection Double Static au format olive, inspirée du savoir-faire marocain et de l'univers des résines haut de gamme. Olive Double Static évoque une identité aromatique profonde et raffinée, mêlant notes boisées, douceur gourmande et caractère résineux. 🇲🇦💎✨\n\n👃 Profil aromatique :\n🍯 Notes douces et légèrement miellées\n🌰 Nuances de noisette et fruits à coque\n🍫 Touches chocolatées gourmandes\n🌿 Fond végétal et résineux\n🪵 Accents boisés et terreux\n🔥 Finition aromatique profonde\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, associant miel, noisette et nuances chocolatées. Des notes boisées et résineuses viennent compléter cette composition, rappelant les profils traditionnels marocains. 🫒🍯\n\n🧤 Texture & présentation :\n💎 Catégorie Double Static\n🫒 Format olive original\n🇲🇦 Inspiration marocaine\n🌿 Univers résineux et authentique\n✨ Présentation soignée\n👑 Identité premium et raffinée\n\n🏆 Le verdict :\nUne identité élégante et pleine de caractère, qui associe douceur miellée, nuances boisées et profondeur résineuse. Olive Double Static se distingue par son format original et son inspiration marocaine traditionnelle. 🫒🧤🇲🇦💎",
-  tarifs: [
-    { weight: '1 olive', price: 100.00 },
-  ]
-}, 
+          id: "Olive Double Static 🫒",
+          flag: "🇲🇦",
+          name: "Olive Double Static 🫒",
+          farm: "🌾 No Farm 🌾",
+          promoEligible: true,
+          type: "STATIC",
+          image: "ProductODS.png",
+          video: "VideoODS.mp4",
+          description:
+            "🫒🧤 OLIVE DOUBLE STATIC — PREMIUM 🧤🫒\n\nUne sélection Double Static au format olive, inspirée du savoir-faire marocain et de l'univers des résines haut de gamme. Olive Double Static évoque une identité aromatique profonde et raffinée, mêlant notes boisées, douceur gourmande et caractère résineux. 🇲🇦💎✨\n\n👃 Profil aromatique :\n🍯 Notes douces et légèrement miellées\n🌰 Nuances de noisette et fruits à coque\n🍫 Touches chocolatées gourmandes\n🌿 Fond végétal et résineux\n🪵 Accents boisés et terreux\n🔥 Finition aromatique profonde\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, associant miel, noisette et nuances chocolatées. Des notes boisées et résineuses viennent compléter cette composition, rappelant les profils traditionnels marocains. 🫒🍯\n\n🧤 Texture & présentation :\n💎 Catégorie Double Static\n🫒 Format olive original\n🇲🇦 Inspiration marocaine\n🌿 Univers résineux et authentique\n✨ Présentation soignée\n👑 Identité premium et raffinée\n\n🏆 Le verdict :\nUne identité élégante et pleine de caractère, qui associe douceur miellée, nuances boisées et profondeur résineuse. Olive Double Static se distingue par son format original et son inspiration marocaine traditionnelle. 🫒🧤🇲🇦💎",
+          tarifs: [{ weight: "1 olive", price: 100.0 }],
+        },
 
-{
+        {
           id: "Permanant maker🍬🇺🇸",
           flag: "🇲🇦",
           name: "Permanant maker🍬🇺🇸",
@@ -415,7 +413,8 @@ setTimeout(showPromoPopup, 350);
           type: "Static",
           image: "ProductPM.png",
           video: "VideoPM.mp4",
-          description:   "🍬🇺🇸 PERMANANT MAKER — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs gourmandes américaines. Permanant Maker développe une identité aromatique riche, mêlant notes candy, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍬 Notes sucrées et candy\n 🍓 Fruits rouges et baies\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant candy, fruits rouges et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands américains. 🍬🍓\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur candy, nuances fruitées et profondeur résineuse. Permanant Maker se distingue par son profil gourmand et son inspiration américaine. 🍬🇺🇸💎",
+          description:
+            "🍬🇺🇸 PERMANANT MAKER — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs gourmandes américaines. Permanant Maker développe une identité aromatique riche, mêlant notes candy, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍬 Notes sucrées et candy\n 🍓 Fruits rouges et baies\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant candy, fruits rouges et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands américains. 🍬🍓\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur candy, nuances fruitées et profondeur résineuse. Permanant Maker se distingue par son profil gourmand et son inspiration américaine. 🍬🇺🇸💎",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -430,7 +429,8 @@ setTimeout(showPromoPopup, 350);
           type: "Static",
           image: "ProductMZ.png",
           video: "VideoMZ.mp4",
-          description:   "🍈🍭 MELONZ — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs gourmandes de la pastèque et du melon. MelonZ développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍈 Notes sucrées de melon\n 🍉 Pastèque fraîche et juteuse\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant melon, pastèque et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍈🍉\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MelonZ se distingue par son profil gourmand et son inspiration estivale. 🍈🍭💎",
+          description:
+            "🍈🍭 MELONZ — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs gourmandes de la pastèque et du melon. MelonZ développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍈 Notes sucrées de melon\n 🍉 Pastèque fraîche et juteuse\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant melon, pastèque et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍈🍉\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MelonZ se distingue par son profil gourmand et son inspiration estivale. 🍈🍭💎",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -445,7 +445,8 @@ setTimeout(showPromoPopup, 350);
           type: "Static",
           image: "ProductGMO.png",
           video: "VideoGMO.mp4",
-          description:   " 🧄🧅 GMO — TERPVALLEY 🏜️\n\n Une sélection Static au profil puissant et résineux, inspirée des saveurs intenses de l’ail et de l’oignon. GMO développe une identité aromatique riche, mêlant notes terreuses, touches épicées et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🧄 Notes d’ail et d’oignon\n 🌿 Fond terreux et résineux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d’une ouverture puissante et résineuse, associant ail, oignon et nuances terreuses. Des notes boisées viennent compléter cette composition, rappelant les profils intenses et authentiques. 🧄🧅\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et intense\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe puissance aromatique, nuances terreuses et profondeur résineuse. GMO se distingue par son profil intense et son inspiration authentique. 🧄🧅⛽️💎",
+          description:
+            " 🧄🧅 GMO — TERPVALLEY 🏜️\n\n Une sélection Static au profil puissant et résineux, inspirée des saveurs intenses de l’ail et de l’oignon. GMO développe une identité aromatique riche, mêlant notes terreuses, touches épicées et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🧄 Notes d’ail et d’oignon\n 🌿 Fond terreux et résineux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d’une ouverture puissante et résineuse, associant ail, oignon et nuances terreuses. Des notes boisées viennent compléter cette composition, rappelant les profils intenses et authentiques. 🧄🧅\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et intense\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe puissance aromatique, nuances terreuses et profondeur résineuse. GMO se distingue par son profil intense et son inspiration authentique. 🧄🧅⛽️💎",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -460,7 +461,8 @@ setTimeout(showPromoPopup, 350);
           type: "Static",
           image: "ProductM.png",
           video: "VideoM.mp4",
-          description:   " 🥭🌴🏖️ Maracuya — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs tropicales. Maracuya développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥭 Notes de maracuya\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant maracuya, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🥭🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Maracuya se distingue par son profil gourmand et son inspiration tropicale. 🥭🌴🏖️💎",
+          description:
+            " 🥭🌴🏖️ Maracuya — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs tropicales. Maracuya développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥭 Notes de maracuya\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant maracuya, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🥭🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Maracuya se distingue par son profil gourmand et son inspiration tropicale. 🥭🌴🏖️💎",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -475,7 +477,8 @@ setTimeout(showPromoPopup, 350);
           type: "Static",
           image: "ProductMP.png",
           video: "VideoMP.mov",
-          description:   " 🍑🍑 MaroccanPeach — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs marocaines. MaroccanPeach développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍑 Notes de pêche marocaine\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant pêche, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍑🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MaroccanPeach se distingue par son profil gourmand et son inspiration tropicale. 🍑🌴🏖️💎",
+          description:
+            " 🍑🍑 MaroccanPeach — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs marocaines. MaroccanPeach développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍑 Notes de pêche marocaine\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant pêche, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍑🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MaroccanPeach se distingue par son profil gourmand et son inspiration tropicale. 🍑🌴🏖️💎",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -490,7 +493,8 @@ setTimeout(showPromoPopup, 350);
           type: "Static",
           image: "ProductF.png",
           video: "VideoF.mp4",
-          description:   " 🥤🧡 FANTA — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥤 Notes d’orange et d’agrumes\n 🍬 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🥤🍊\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🥤🧡💎",
+          description:
+            " 🥤🧡 FANTA — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥤 Notes d’orange et d’agrumes\n 🍬 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🥤🍊\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🥤🧡💎",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -505,7 +509,8 @@ setTimeout(showPromoPopup, 350);
           type: "Static",
           image: "ProductSBG.png",
           video: "VideoSBG.mp4",
-          description:   " 🍊🍒🟣✨ sb x gold cherry — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍊 Notes d’orange et d’agrumes\n 🍒 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍊🍒\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🍊🍒🟣✨",
+          description:
+            " 🍊🍒🟣✨ sb x gold cherry — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍊 Notes d’orange et d’agrumes\n 🍒 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍊🍒\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🍊🍒🟣✨",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -520,7 +525,8 @@ setTimeout(showPromoPopup, 350);
           type: "Static",
           image: "ProductICC.jpg",
           video: "VideoICC.mov",
-          description:   " 🍍🥥 TropCherry — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs tropicales. TropCherry développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍍 Notes de mangue et de papaye\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant fruits exotiques, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍍🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. TropCherry se distingue par son profil gourmand et son inspiration tropicale. 🍍🥥🏖️💎",
+          description:
+            " 🍍🥥 TropCherry — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs tropicales. TropCherry développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍍 Notes de mangue et de papaye\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant fruits exotiques, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍍🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. TropCherry se distingue par son profil gourmand et son inspiration tropicale. 🍍🥥🏖️💎",
           tarifs: [
             { weight: "3G", price: 50.0 },
             { weight: "10G", price: 140.0 },
@@ -539,7 +545,7 @@ setTimeout(showPromoPopup, 350);
       image: "CategWeed.png", // Ton image de catégorie Weed
 
       products: [
-          {
+        {
           id: "GrandiFlora🇺🇸",
           flag: "🇺🇸",
           name: "GrandiFlora 🌸👑🇺🇸",
@@ -549,16 +555,16 @@ setTimeout(showPromoPopup, 350);
           image: "ProductGF.png",
           video: "VideoGF.mp4",
           description:
-                  "🌸👑 GRANDIFLORA — CALI FLOWERS PREMIUM 👑🌸\n\nUne sélection à l'identité florale, élégante et raffinée. GrandiFlora évoque un univers aromatique sophistiqué, mêlant douceur fruitée, nuances végétales et notes gourmandes. Une inspiration californienne au caractère distingué. 🇺🇸✨\n\n👃 Profil aromatique :\n🌸 Notes florales délicates\n🍇 Fruits noirs et raisin sucré\n🍦 Nuances crémeuses et vanillées\n🌿 Fond végétal frais\n🍯 Douceur légèrement miellée\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture florale et fruitée, accompagnée de nuances sucrées et crémeuses. L'ensemble rappelle un mélange de fleurs fraîches, de fruits mûrs et de gourmandise vanillée. 🌸🍇\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🌸 Univers floral et raffiné\n✨ Signature aromatique élégante\n\n🏆 Le verdict :\nUne identité distinguée qui associe fleurs, fruits noirs et douceur crémeuse dans un univers aromatique raffiné. 🌸👑💎",
-                tarifs: [
-                        { weight: '5G', price: 70.00 },
-                        { weight: '10G', price: 130.00 },
-                        { weight: '20G', price: 220.00 },
-                        { weight: '50G', price: 450.00 },
-                        { weight: '100G', price: 850.00 },
-                    ],
+            "🌸👑 GRANDIFLORA — CALI FLOWERS PREMIUM 👑🌸\n\nUne sélection à l'identité florale, élégante et raffinée. GrandiFlora évoque un univers aromatique sophistiqué, mêlant douceur fruitée, nuances végétales et notes gourmandes. Une inspiration californienne au caractère distingué. 🇺🇸✨\n\n👃 Profil aromatique :\n🌸 Notes florales délicates\n🍇 Fruits noirs et raisin sucré\n🍦 Nuances crémeuses et vanillées\n🌿 Fond végétal frais\n🍯 Douceur légèrement miellée\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture florale et fruitée, accompagnée de nuances sucrées et crémeuses. L'ensemble rappelle un mélange de fleurs fraîches, de fruits mûrs et de gourmandise vanillée. 🌸🍇\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🌸 Univers floral et raffiné\n✨ Signature aromatique élégante\n\n🏆 Le verdict :\nUne identité distinguée qui associe fleurs, fruits noirs et douceur crémeuse dans un univers aromatique raffiné. 🌸👑💎",
+          tarifs: [
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 130.0 },
+            { weight: "20G", price: 220.0 },
+            { weight: "50G", price: 450.0 },
+            { weight: "100G", price: 850.0 },
+          ],
         },
-         {
+        {
           id: "Animal Mints🇺🇸",
           flag: "🇺🇸",
           name: "Animal Mints 🐾🍃🇺🇸",
@@ -568,16 +574,16 @@ setTimeout(showPromoPopup, 350);
           image: "ProductAM.png",
           video: "VideoAM.mp4",
           description:
-                  "🐾🍃 ANIMAL MINTS — CALI FLOWERS PREMIUM 🍃🐾\n\nUne sélection à l'identité fraîche, gourmande et pleine de caractère. Animal Mints évoque une association originale entre fraîcheur mentholée, douceur pâtissière et nuances végétales profondes. 🇺🇸✨\n\n👃 Profil aromatique :\n🍃 Menthe fraîche et végétale\n🍪 Notes biscuitées gourmandes\n🍦 Fond crémeux et vanillé\n🌿 Nuances herbacées\n🌰 Touches légèrement boisées\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fraîche et végétale, suivie de notes biscuitées et crémeuses. Une composition qui rappelle les gourmandises à la menthe et les desserts vanillés. 🍃🍪\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n❄️ Univers frais et mentholé\n🍪 Signature gourmande\n\n🏆 Le verdict :\nUne identité originale qui joue sur le contraste entre fraîcheur de la menthe, douceur biscuitée et nuances végétales. 🐾🍃✨",
-                tarifs: [
-                        { weight: '5G', price: 70.00 },
-                        { weight: '10G', price: 130.00 },
-                        { weight: '20G', price: 220.00 },
-                        { weight: '50G', price: 450.00 },
-                        { weight: '100G', price: 850.00 },
-                    ],
+            "🐾🍃 ANIMAL MINTS — CALI FLOWERS PREMIUM 🍃🐾\n\nUne sélection à l'identité fraîche, gourmande et pleine de caractère. Animal Mints évoque une association originale entre fraîcheur mentholée, douceur pâtissière et nuances végétales profondes. 🇺🇸✨\n\n👃 Profil aromatique :\n🍃 Menthe fraîche et végétale\n🍪 Notes biscuitées gourmandes\n🍦 Fond crémeux et vanillé\n🌿 Nuances herbacées\n🌰 Touches légèrement boisées\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fraîche et végétale, suivie de notes biscuitées et crémeuses. Une composition qui rappelle les gourmandises à la menthe et les desserts vanillés. 🍃🍪\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n❄️ Univers frais et mentholé\n🍪 Signature gourmande\n\n🏆 Le verdict :\nUne identité originale qui joue sur le contraste entre fraîcheur de la menthe, douceur biscuitée et nuances végétales. 🐾🍃✨",
+          tarifs: [
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 130.0 },
+            { weight: "20G", price: 220.0 },
+            { weight: "50G", price: 450.0 },
+            { weight: "100G", price: 850.0 },
+          ],
         },
-         {
+        {
           id: "BlueBerry🇺🇸",
           flag: "🇺🇸",
           name: "BlueBerry 🫐💜🇺🇸",
@@ -587,16 +593,16 @@ setTimeout(showPromoPopup, 350);
           image: "ProductBBB.png",
           video: "VideoBBB.mp4",
           description:
-                  "🫐💜 BLUEBERRY — CALI FLOWERS PREMIUM 💜🫐\n\nUne sélection à l'identité fruitée, douce et gourmande. BlueBerry évoque un univers aromatique inspiré des myrtilles mûres, des baies sauvages et des desserts aux fruits rouges. 🇺🇸✨\n\n👃 Profil aromatique :\n🫐 Myrtilles sucrées\n🍇 Raisin et fruits violets\n🍓 Nuances de fruits rouges\n🍬 Douceur candy fruitée\n🍦 Fond légèrement crémeux\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fruitée dominée par les myrtilles, accompagnée de nuances de raisin sucré et d'une rondeur crémeuse rappelant les desserts aux baies. 🫐🍇\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🫐 Univers berry et fruité\n💜 Signature douce et gourmande\n\n🏆 Le verdict :\nUne identité fruitée qui met à l'honneur la myrtille, les fruits violets et la gourmandise des baies sucrées. 🫐💜✨",
-                tarifs: [
-                        { weight: '5G', price: 70.00 },
-                        { weight: '10G', price: 130.00 },
-                        { weight: '20G', price: 220.00 },
-                        { weight: '50G', price: 450.00 },
-                        { weight: '100G', price: 850.00 },
-                    ],
+            "🫐💜 BLUEBERRY — CALI FLOWERS PREMIUM 💜🫐\n\nUne sélection à l'identité fruitée, douce et gourmande. BlueBerry évoque un univers aromatique inspiré des myrtilles mûres, des baies sauvages et des desserts aux fruits rouges. 🇺🇸✨\n\n👃 Profil aromatique :\n🫐 Myrtilles sucrées\n🍇 Raisin et fruits violets\n🍓 Nuances de fruits rouges\n🍬 Douceur candy fruitée\n🍦 Fond légèrement crémeux\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fruitée dominée par les myrtilles, accompagnée de nuances de raisin sucré et d'une rondeur crémeuse rappelant les desserts aux baies. 🫐🍇\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🫐 Univers berry et fruité\n💜 Signature douce et gourmande\n\n🏆 Le verdict :\nUne identité fruitée qui met à l'honneur la myrtille, les fruits violets et la gourmandise des baies sucrées. 🫐💜✨",
+          tarifs: [
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 130.0 },
+            { weight: "20G", price: 220.0 },
+            { weight: "50G", price: 450.0 },
+            { weight: "100G", price: 850.0 },
+          ],
         },
-         {
+        {
           id: "Seven Leaves🇺🇸",
           flag: "🇺🇸",
           name: "Seven Leaves 🍁7️⃣🇺🇸",
@@ -606,16 +612,16 @@ setTimeout(showPromoPopup, 350);
           image: "ProductSL.png",
           video: "VideoSL.mp4",
           description:
-                  "🍁7️⃣ SEVEN LEAVES — CALI FLOWERS PREMIUM 7️⃣🍁\n\nUne sélection à l'identité végétale, authentique et raffinée. Seven Leaves évoque un univers aromatique naturel, mêlant fraîcheur herbacée, notes boisées et douceur fruitée. Une inspiration botanique au caractère élégant. 🇺🇸✨\n\n👃 Profil aromatique :\n🌿 Notes végétales et herbacées\n🍋 Agrumes frais et légers\n🌲 Nuances boisées\n🍯 Fond légèrement sucré\n🌸 Touches florales discrètes\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture végétale et citronnée, accompagnée de nuances boisées et florales. L'ensemble évoque un jardin aromatique, entre fraîcheur naturelle et douceur discrète. 🌿🍋\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🍁 Univers botanique et naturel\n✨ Signature végétale raffinée\n\n🏆 Le verdict :\nUne identité authentique qui associe fraîcheur herbacée, agrumes et nuances boisées dans un univers botanique élégant. 🍁7️⃣💎",
-                tarifs: [
-                        { weight: '5G', price: 70.00 },
-                        { weight: '10G', price: 130.00 },
-                        { weight: '20G', price: 220.00 },
-                        { weight: '50G', price: 450.00 },
-                        { weight: '100G', price: 850.00 },
-                    ],
+            "🍁7️⃣ SEVEN LEAVES — CALI FLOWERS PREMIUM 7️⃣🍁\n\nUne sélection à l'identité végétale, authentique et raffinée. Seven Leaves évoque un univers aromatique naturel, mêlant fraîcheur herbacée, notes boisées et douceur fruitée. Une inspiration botanique au caractère élégant. 🇺🇸✨\n\n👃 Profil aromatique :\n🌿 Notes végétales et herbacées\n🍋 Agrumes frais et légers\n🌲 Nuances boisées\n🍯 Fond légèrement sucré\n🌸 Touches florales discrètes\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture végétale et citronnée, accompagnée de nuances boisées et florales. L'ensemble évoque un jardin aromatique, entre fraîcheur naturelle et douceur discrète. 🌿🍋\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🍁 Univers botanique et naturel\n✨ Signature végétale raffinée\n\n🏆 Le verdict :\nUne identité authentique qui associe fraîcheur herbacée, agrumes et nuances boisées dans un univers botanique élégant. 🍁7️⃣💎",
+          tarifs: [
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 130.0 },
+            { weight: "20G", price: 220.0 },
+            { weight: "50G", price: 450.0 },
+            { weight: "100G", price: 850.0 },
+          ],
         },
-         {
+        {
           id: "LIL22🇺🇸",
           flag: "🇺🇸",
           name: "LIL22 💎2️⃣2️⃣🇺🇸",
@@ -625,16 +631,16 @@ setTimeout(showPromoPopup, 350);
           image: "ProductLL.png",
           video: "VideoLL.mp4",
           description:
-                  "💎2️⃣2️⃣ LIL22 — CALI FLOWERS PREMIUM 2️⃣2️⃣💎\n\nUne sélection à l'identité moderne, fruitée et originale. LIL22 évoque un univers aromatique inspiré des confiseries américaines, mêlant notes candy, fruits exotiques et nuances crémeuses. 🇺🇸✨\n\n👃 Profil aromatique :\n🍬 Bonbons fruités et sucrés\n🍇 Raisin et fruits noirs\n🍊 Agrumes doux\n🍦 Nuances vanillées et crémeuses\n🌿 Fond végétal discret\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture candy et fruitée, accompagnée de nuances d'agrumes et d'une douceur crémeuse. Une inspiration moderne qui rappelle les assortiments de confiseries aux fruits. 🍬🍇\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🍬 Univers candy et gourmand\n2️⃣2️⃣ Identité moderne et distinctive\n\n🏆 Le verdict :\nUne signature colorée et contemporaine qui associe fruits sucrés, agrumes et nuances crémeuses dans un univers gourmand. 💎2️⃣2️⃣✨",
-                tarifs: [
-                        { weight: '5G', price: 70.00 },
-                        { weight: '10G', price: 130.00 },
-                        { weight: '20G', price: 220.00 },
-                        { weight: '50G', price: 450.00 },
-                        { weight: '100G', price: 850.00 },
-                    ],
+            "💎2️⃣2️⃣ LIL22 — CALI FLOWERS PREMIUM 2️⃣2️⃣💎\n\nUne sélection à l'identité moderne, fruitée et originale. LIL22 évoque un univers aromatique inspiré des confiseries américaines, mêlant notes candy, fruits exotiques et nuances crémeuses. 🇺🇸✨\n\n👃 Profil aromatique :\n🍬 Bonbons fruités et sucrés\n🍇 Raisin et fruits noirs\n🍊 Agrumes doux\n🍦 Nuances vanillées et crémeuses\n🌿 Fond végétal discret\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture candy et fruitée, accompagnée de nuances d'agrumes et d'une douceur crémeuse. Une inspiration moderne qui rappelle les assortiments de confiseries aux fruits. 🍬🍇\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🍬 Univers candy et gourmand\n2️⃣2️⃣ Identité moderne et distinctive\n\n🏆 Le verdict :\nUne signature colorée et contemporaine qui associe fruits sucrés, agrumes et nuances crémeuses dans un univers gourmand. 💎2️⃣2️⃣✨",
+          tarifs: [
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 130.0 },
+            { weight: "20G", price: 220.0 },
+            { weight: "50G", price: 450.0 },
+            { weight: "100G", price: 850.0 },
+          ],
         },
-      /*   {
+        /*   {
                     id: 'Bhb',
                     flag: '🇺🇸',
                     name: 'Bhb 🎃',
@@ -668,7 +674,6 @@ setTimeout(showPromoPopup, 350);
                         { weight: '50g', price: 350.00 },
                     ]
                 },  */
-
       ],
     },
 
@@ -680,7 +685,7 @@ setTimeout(showPromoPopup, 350);
       image: "CategFrozen.png", // Ton image de catégorie Weed
 
       products: [
-           {
+        {
           id: "Dulce De Uva",
           flag: "🇲🇦",
           name: "Dulce De Uva 🇲🇦🍇",
@@ -692,12 +697,12 @@ setTimeout(showPromoPopup, 350);
           description:
             " 🍇❄️ DULCE DE UVA — FROZEN PREMIUM ❄️🍇\n\nUne sélection Frozen à l'identité fruitée, douce et gourmande. Dulce De Uva évoque un univers aromatique inspiré des raisins mûrs, des baies sucrées et des desserts aux fruits rouges. 🇲🇦✨\n\n👃 Profil aromatique :\n🍇 Raisin noir et fruits rouges\n🍬 Douceur candy fruitée\n🍦 Fond légèrement crémeux\n🌿 Nuances végétales subtiles\n🌸 Petite touche florale\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fruitée dominée par les raisins, accompagnée de nuances sucrées et crémeuses. L'ensemble rappelle un dessert aux fruits rouges, gourmand et raffiné. 🍇🍬\n\n❄️ Texture & présentation :\n💎 Sélection Frozen premium\n🧊 Univers frais et fruité\n🇲🇦 Inspiration marocaine\n✨ Signature douce et gourmande\n🔥 Identité aromatique expressive\n\n🏆 Le verdict :\nUne Frozen élégante qui associe douceur fruitée, nuances crémeuses et profondeur aromatique dans un univers gourmand. 🍇❄️🔥",
           tarifs: [
-              { weight: '5G', price: 70.00 },
-              { weight: '10G', price: 120.00 },
-              { weight: '25G', price: 250.00 },
-                  ],
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 120.0 },
+            { weight: "25G", price: 250.0 },
+          ],
         },
-         {
+        {
           id: "GMO 🧄🧅⛽️",
           flag: "🇲🇦",
           name: "GMO 🧄🧅⛽️",
@@ -709,12 +714,12 @@ setTimeout(showPromoPopup, 350);
           description:
             " 🧄🧅 GMO — FROZEN PREMIUM ❄️🧄\n\nUne sélection Frozen à l'identité puissante, résineuse et aromatique. GMO se distingue par un profil gassy et terreux, avec des nuances végétales et une texture soignée. Une signature expressive pour les amateurs de profils plus lourds et caractériels. 🇲🇦✨\n\n👃 Profil aromatique :\n🧄 Notes d’ail et d’oignon\n🌿 Fond végétal et terreux\n🔥 Nuances résineuses intenses\n❄️ Fraîcheur aromatique marquée\n🍋 Petite touche citronnée\n\n🌈 Signature aromatique :\nUn profil imaginé autour d’une ouverture gassy et résineuse, suivie de notes terreuses et végétales. Des nuances plus fraîches et légèrement citronnées viennent compléter l’ensemble, pour une identité à la fois puissante et expressive. 🧄🧅\n\n❄️ Texture & présentation :\n💎 Sélection Frozen premium\n🧊 Univers frais et résineux\n🇲🇦 Inspiration marocaine\n✨ Signature aromatique intense\n🔥 Identité gassy et caractéristique\n\n🏆 Le verdict :\nUne Frozen puissante et expressive, qui associe gassy, terreux et résineux dans une identité aromatique très marquée. 🧄🧅⛽️❄️",
           tarifs: [
-              { weight: '5G', price: 70.00 },
-              { weight: '10G', price: 120.00 },
-              { weight: '25G', price: 250.00 },
-                  ],
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 120.0 },
+            { weight: "25G", price: 250.0 },
+          ],
         },
-         {
+        {
           id: "SuperBoof 🇲🇦",
           flag: "🇲🇦",
           name: "SuperBoof 🇲🇦",
@@ -726,12 +731,12 @@ setTimeout(showPromoPopup, 350);
           description:
             "🍊❄️ SUPERBOOF — FROZEN PREMIUM ❄️🍊\n\nUne sélection Frozen à l'identité fruitée, fraîche et moderne. SuperBoof se distingue par un profil aromatique expressif, mêlant agrumes, douceur gourmande et nuances légèrement crémeuses. Une signature lumineuse et bien travaillée pour les amateurs de profils premium. 🇲🇦✨\n\n👃 Profil aromatique :\n🍊 Orange douce et mandarine\n🍋 Zestes d’agrumes frais\n🍬 Nuances candy fruitées\n🍦 Fond crémeux et léger\n🌿 Petite touche végétale propre\n\n🌈 Signature aromatique :\nUn profil imaginé autour d’une ouverture vive et fruitée, dominée par des notes d’agrumes sucrés. Des nuances plus douces et crémeuses viennent ensuite équilibrer l’ensemble, pour une identité à la fois fraîche, gourmande et moderne. 🍊🍬\n\n❄️ Texture & présentation :\n💎 Sélection Frozen premium\n🧊 Univers frais et fruité\n🇲🇦 Inspiration marocaine\n✨ Signature propre et élégante\n🔥 Identité aromatique expressive\n\n🏆 Le verdict :\nUne Frozen lumineuse et gourmande, qui associe fraîcheur des agrumes, douceur candy et rondeur crémeuse dans une identité moderne et très agréable. 🍊❄️🔥",
           tarifs: [
-              { weight: '5G', price: 70.00 },
-              { weight: '10G', price: 120.00 },
-              { weight: '25G', price: 250.00 },
-                  ],
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 120.0 },
+            { weight: "25G", price: 250.0 },
+          ],
         },
-         {
+        {
           id: "Mandarina",
           flag: "🇺🇸",
           name: "Mandarina 🍊",
@@ -743,12 +748,12 @@ setTimeout(showPromoPopup, 350);
           description:
             "🍊❄️ MANDARINA — FROZEN PREMIUM ❄️🍊\n\nUne sélection Frozen à l'identité fruitée, lumineuse et tropicale. Mandarina évoque toute la fraîcheur des agrumes, avec une belle douceur inspirée des mandarines mûres et des oranges sucrées. 🇺🇸✨\n\n👃 Profil aromatique :\n🍊 Mandarine mûre et juteuse\n🍋 Zestes d'agrumes frais\n🍬 Nuances candy fruitées\n🍯 Fond légèrement miellé\n🌸 Petite touche florale\n\n🌈 Signature aromatique :\nUne composition imaginée autour d'une ouverture vive et citronnée, suivie d'une douceur fruitée rappelant la mandarine fraîche. Les nuances sucrées et florales apportent une identité ensoleillée et gourmande. 🍊🌞\n\n❄️ Texture & présentation :\n💎 Sélection Frozen\n🧊 Univers frais et fruité\n🍊 Inspiration agrumes\n✨ Identité tropicale et lumineuse\n\n🏆 Le verdict :\nUne signature ensoleillée qui met la mandarine à l'honneur. Entre agrumes frais, douceur fruitée et nuances gourmandes, Mandarina affiche une identité pleine de fraîcheur. 🍊❄️🔥",
           tarifs: [
-              { weight: '5G', price: 70.00 },
-              { weight: '10G', price: 120.00 },
-              { weight: '25G', price: 250.00 },
-                  ],
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 120.0 },
+            { weight: "25G", price: 250.0 },
+          ],
         },
-           {
+        {
           id: "Frosty",
           flag: "🇺🇸",
           name: "Frosty ❄️",
@@ -758,12 +763,12 @@ setTimeout(showPromoPopup, 350);
           image: "ProductFY.jpg",
           video: "",
           description:
-                  "⛽❄️ FROSTY — FROZEN 160/73U ❄️⛽\n\nUne sélection Frozen premium au profil gassy, frais et puissant en arômes. Frosty Diesel se distingue par une identité diesel bien marquée, une texture soignée et une belle profondeur aromatique destinée aux amateurs de profils plus lourds et caractériels. 🇺🇸🔥\n\n👃 Profil aromatique :\n⛽ Notes diesel et gassy bien présentes\n🍋 Petite touche citronnée fraîche\n🌿 Fond végétal propre\n🔥 Finition résineuse intense\n❄️ Fraîcheur aromatique marquée\n\n👅 Goût :\nEn bouche, Frosty Diesel développe une attaque riche et aromatique, dominée par des notes gassy et légèrement citronnées. Le profil reste profond, propre et long en bouche, avec une finale résineuse qui apporte beaucoup de caractère. 😮‍💨⛽\n\n❄️ Texture & qualité :\n💎 Frozen 160/73u soigneusement sélectionné\n🤲 Texture propre et agréable à travailler\n🌈 Arômes bien conservés\n☁️ Dégustation dense et savoureuse\n🔥 Profil gassy, frais et premium\n\n🏆 Le verdict :\nUne Frozen de caractère, idéale pour ceux qui aiment les profils diesel, résineux et bien marqués. Frosty Diesel combine fraîcheur, intensité aromatique et finition premium dans une sélection très solide. ⛽❄️🔥",
-                tarifs: [
+            "⛽❄️ FROSTY — FROZEN 160/73U ❄️⛽\n\nUne sélection Frozen premium au profil gassy, frais et puissant en arômes. Frosty Diesel se distingue par une identité diesel bien marquée, une texture soignée et une belle profondeur aromatique destinée aux amateurs de profils plus lourds et caractériels. 🇺🇸🔥\n\n👃 Profil aromatique :\n⛽ Notes diesel et gassy bien présentes\n🍋 Petite touche citronnée fraîche\n🌿 Fond végétal propre\n🔥 Finition résineuse intense\n❄️ Fraîcheur aromatique marquée\n\n👅 Goût :\nEn bouche, Frosty Diesel développe une attaque riche et aromatique, dominée par des notes gassy et légèrement citronnées. Le profil reste profond, propre et long en bouche, avec une finale résineuse qui apporte beaucoup de caractère. 😮‍💨⛽\n\n❄️ Texture & qualité :\n💎 Frozen 160/73u soigneusement sélectionné\n🤲 Texture propre et agréable à travailler\n🌈 Arômes bien conservés\n☁️ Dégustation dense et savoureuse\n🔥 Profil gassy, frais et premium\n\n🏆 Le verdict :\nUne Frozen de caractère, idéale pour ceux qui aiment les profils diesel, résineux et bien marqués. Frosty Diesel combine fraîcheur, intensité aromatique et finition premium dans une sélection très solide. ⛽❄️🔥",
+          tarifs: [
             { weight: "5G", price: 50.0 },
             { weight: "10G", price: 90.0 },
             { weight: "25G", price: 200.0 },
-                    ],
+          ],
         },
       ],
     },
@@ -775,7 +780,26 @@ setTimeout(showPromoPopup, 350);
       image: "Categ3X.png", // Ton image de catégorie Weed
 
       products: [
-         {
+        {
+          id: "runtz",
+          flag: "🇲🇦",
+          name: "Runtz 🍓",
+          farm: "🌾 No Farm 🌾",
+          promoEligible: true,
+          type: "3xFiltre",
+          image: "ProductRZZ.png",
+          video: "VideoRZZ.mp4",
+          description:
+            " 🍓👑 RUNTZ — 3X FILTRE PREMIUM 👑🍓 \n\nUne sélection 3X Filtre à l'identité affirmée, classique et raffinée. Runtz évoque un univers aromatique profond, mêlant notes résineuses, douceur gourmande et touches boisées. Une signature inspirée du savoir-faire marocain. 🇲🇦✨\n\n👃 Profil aromatique :\n🍯 Notes douces et miellées\n🌰 Touches de noisette grillée\n🌿 Fond végétal et résineux\n🍫 Nuances chocolatées\n🪵 Finition boisée et terreuse\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, accompagnée de nuances boisées et légèrement épicées. L'ensemble évoque une identité traditionnelle, profonde et équilibrée. 🍓🌿\n\n✨ Texture & présentation :\n💎 Sélection 3X Filtre\n🤲 Univers résineux et authentique\n🇲🇦 Inspiration marocaine\n👑 Identité classique et élégante\n\n🏆 Le verdict :\nUne signature de caractère, entre douceur miellée, notes boisées et profondeur résineuse. Runtz porte une identité sobre, authentique et distinguée. 🍓👑🔥",
+          tarifs: [
+            { weight: "5G", price: 50.0 },
+            { weight: "10G", price: 80.0 },
+            { weight: "20G", price: 140.0 },
+            { weight: "50G", price: 250.0 },
+            { weight: "100G", price: 400.0 },
+          ],
+        },
+        {
           id: "Peach Oz ⭐",
           flag: "🇲🇦",
           name: "Peach Oz ⭐",
@@ -785,7 +809,7 @@ setTimeout(showPromoPopup, 350);
           image: "ProductPOZ.png",
           video: "VideoPOZ.mov",
           description:
-                " 🍑👑 PEACH OZ — 3X FILTRE PREMIUM 👑🍑 \n\nUne sélection 3X Filtre à l'identité affirmée, classique et raffinée. Peach Oz évoque un univers aromatique profond, mêlant notes résineuses, douceur gourmande et touches boisées. Une signature inspirée du savoir-faire marocain. 🇲🇦✨\n\n👃 Profil aromatique :\n🍯 Notes douces et miellées\n🌰 Touches de noisette grillée\n🌿 Fond végétal et résineux\n🍫 Nuances chocolatées\n🪵 Finition boisée et terreuse\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, accompagnée de nuances boisées et légèrement épicées. L'ensemble évoque une identité traditionnelle, profonde et équilibrée. 🍑🌿\n\n✨ Texture & présentation :\n💎 Sélection 3X Filtre\n🤲 Univers résineux et authentique\n🇲🇦 Inspiration marocaine\n👑 Identité classique et élégante\n\n🏆 Le verdict :\nUne signature de caractère, entre douceur miellée, notes boisées et profondeur résineuse. Peach Oz porte une identité sobre, authentique et distinguée. 🍑👑🔥",
+            " 🍑👑 PEACH OZ — 3X FILTRE PREMIUM 👑🍑 \n\nUne sélection 3X Filtre à l'identité affirmée, classique et raffinée. Peach Oz évoque un univers aromatique profond, mêlant notes résineuses, douceur gourmande et touches boisées. Une signature inspirée du savoir-faire marocain. 🇲🇦✨\n\n👃 Profil aromatique :\n🍯 Notes douces et miellées\n🌰 Touches de noisette grillée\n🌿 Fond végétal et résineux\n🍫 Nuances chocolatées\n🪵 Finition boisée et terreuse\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, accompagnée de nuances boisées et légèrement épicées. L'ensemble évoque une identité traditionnelle, profonde et équilibrée. 🍑🌿\n\n✨ Texture & présentation :\n💎 Sélection 3X Filtre\n🤲 Univers résineux et authentique\n🇲🇦 Inspiration marocaine\n👑 Identité classique et élégante\n\n🏆 Le verdict :\nUne signature de caractère, entre douceur miellée, notes boisées et profondeur résineuse. Peach Oz porte une identité sobre, authentique et distinguée. 🍑👑🔥",
           tarifs: [
             { weight: "5G", price: 50.0 },
             { weight: "10G", price: 80.0 },
@@ -794,7 +818,7 @@ setTimeout(showPromoPopup, 350);
             { weight: "100G", price: 400.0 },
           ],
         },
-         {
+        {
           id: "Fruity Peach 🍑",
           flag: "🇲🇦",
           name: "Fruity Peach 🍑",
@@ -804,7 +828,7 @@ setTimeout(showPromoPopup, 350);
           image: "ProductFP.png",
           video: "VideoFP.mov",
           description:
-                "🍑👑 Fruity Peach — 3X FILTRE PREMIUM 👑🍑 \n\nUne sélection 3X Filtre à l'identité affirmée, classique et raffinée. Fruity Peach évoque un univers aromatique profond, mêlant notes résineuses, douceur gourmande et touches boisées. Une signature inspirée du savoir-faire marocain. 🇲🇦✨\n\n👃 Profil aromatique :\n🍯 Notes douces et miellées\n🌰 Touches de noisette grillée\n🌿 Fond végétal et résineux\n🍫 Nuances chocolatées\n🪵 Finition boisée et terreuse\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, accompagnée de nuances boisées et légèrement épicées. L'ensemble évoque une identité traditionnelle, profonde et équilibrée. 🍑🌿\n\n✨ Texture & présentation :\n💎 Sélection 3X Filtre\n🤲 Univers résineux et authentique\n🇲🇦 Inspiration marocaine\n👑 Identité classique et élégante\n\n🏆 Le verdict :\nUne signature de caractère, entre douceur miellée, notes boisées et profondeur résineuse. Fruity Peach porte une identité sobre, authentique et distinguée. 🍑👑🔥",
+            "🍑👑 Fruity Peach — 3X FILTRE PREMIUM 👑🍑 \n\nUne sélection 3X Filtre à l'identité affirmée, classique et raffinée. Fruity Peach évoque un univers aromatique profond, mêlant notes résineuses, douceur gourmande et touches boisées. Une signature inspirée du savoir-faire marocain. 🇲🇦✨\n\n👃 Profil aromatique :\n🍯 Notes douces et miellées\n🌰 Touches de noisette grillée\n🌿 Fond végétal et résineux\n🍫 Nuances chocolatées\n🪵 Finition boisée et terreuse\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, accompagnée de nuances boisées et légèrement épicées. L'ensemble évoque une identité traditionnelle, profonde et équilibrée. 🍑🌿\n\n✨ Texture & présentation :\n💎 Sélection 3X Filtre\n🤲 Univers résineux et authentique\n🇲🇦 Inspiration marocaine\n👑 Identité classique et élégante\n\n🏆 Le verdict :\nUne signature de caractère, entre douceur miellée, notes boisées et profondeur résineuse. Fruity Peach porte une identité sobre, authentique et distinguée. 🍑👑🔥",
           tarifs: [
             { weight: "5G", price: 50.0 },
             { weight: "10G", price: 80.0 },
@@ -813,7 +837,6 @@ setTimeout(showPromoPopup, 350);
             { weight: "100G", price: 400.0 },
           ],
         },
-       
       ],
     },
     {
@@ -824,7 +847,7 @@ setTimeout(showPromoPopup, 350);
       image: "CategHash.png", // Ton image de catégorie Weed
 
       products: [
-         {
+        {
           id: "Jaune Mousseux 🌰",
           flag: "🇲🇦",
           name: "Jaune Mousseux 🌰",
@@ -842,9 +865,9 @@ setTimeout(showPromoPopup, 350);
             { weight: "100g", price: 310.0 },
           ],
         },
-      ]
+      ],
     },
-      {
+    {
       id: "EXTRA",
       name: "EXTRA 🔞",
       type: "EXTRA",
@@ -965,7 +988,7 @@ setTimeout(showPromoPopup, 350);
         },
       ],
     },
-  /*
+    /*
         // ============================================================
     // CATEGORIE 3 : PACKS DE NOEL 🎄
     // ============================================================
