@@ -583,7 +583,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "100G", price: 850.0 },
           ],
         },
-        {
+       /*  {
           id: "BlueBerry🇺🇸",
           flag: "🇺🇸",
           name: "BlueBerry 🫐💜🇺🇸",
@@ -601,7 +601,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "50G", price: 450.0 },
             { weight: "100G", price: 850.0 },
           ],
-        },
+        }, */
         {
           id: "Seven Leaves🇺🇸",
           flag: "🇺🇸",
@@ -736,7 +736,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "25G", price: 250.0 },
           ],
         },
-        {
+       /*  {
           id: "Mandarina",
           flag: "🇺🇸",
           name: "Mandarina 🍊",
@@ -752,7 +752,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "10G", price: 120.0 },
             { weight: "25G", price: 250.0 },
           ],
-        },
+        }, */
         {
           id: "Frosty",
           flag: "🇺🇸",
