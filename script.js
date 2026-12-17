@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // --- DONNÉES DE L'APPLICATION (O'COFFEE) ---
  const appData = [
-    // ============================================================
+   // ============================================================
     // CATEGORIE 1 : HOLLANDE 🌿
     // ============================================================
     {
@@ -418,8 +418,8 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             " ⚡️ DOUBLE STATIC — FLY FARM ✈️🧤\n\nUne sélection Double Static au profil aromatique intense, fruité et résineux. Double Static évoque un mélange de saveurs sucrées, acidulées et légèrement gassy, offrant une expérience premium pour les amateurs de résines marocaines. 🇲🇦✨\n\n👃 Profil aromatique :\n🍬 Notes sucrées et candy\n🍊 Agrumes frais et zestés\n🌿 Fond végétal et résineux\n❄️ Nuances glacées et mentholées\n🔥 Finition aromatique puissante\n\n👅 Signature aromatique :\nUn profil imaginé autour d’une ouverture sucrée et fruitée, avec des touches acidulées et un fond résineux qui apporte profondeur et caractère. ⚡️🍬\n\n🧤 Présentation :\n💎 Double Static Sift\n✈️ Collection Fly Farm\n🇲🇦 Origine indiquée : Maroc\n❄️ Identité fraîche et fruitée\n\n🏆 Le verdict :\nUne identité qui combine intensité aromatique, richesse fruitée et finition résineuse. Double Static est une sélection premium pour les connaisseurs à la recherche d’une expérience unique. ⚡️🧤🇲🇦",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 140.0 },
           ],
         },
         /*           {
@@ -639,11 +639,10 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "🍒🇺🇸 CHERRY P — CALI FLOWERS PREMIUM 🇺🇸🍒\n\nUne sélection à l'identité fruitée, sucrée et gourmande. Cherry P évoque un univers aromatique inspiré des cerises mûres, des baies sucrées et d'une touche de douceur qui rappelle les desserts fruités. 🇺🇸✨\n\n👃 Profil aromatique :\n🍒 Cerises mûres et juteuses\n🍓 Fruits rouges et baies\n🍬 Douceur sucrée et candy\n🌿 Fond végétal frais\n🍦 Nuances crémeuses légères\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fruitée et sucrée, suivie de notes gourmandes et crémeuses. Une composition qui rappelle les desserts aux fruits rouges et les gourmandises sucrées. 🍒🍓\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🍒 Univers fruité et gourmand\n✨ Signature aromatique sucrée\n\n🏆 Le verdict :\nUne identité originale qui joue sur le contraste entre fraîcheur fruitée, douceur sucrée et nuances crémeuses. Cherry P est une sélection premium pour les amateurs de saveurs fruitées et gourmandes. 🍒🇺🇸✨",
           tarifs: [
-            { weight: "5G", price: 70.0 },
-            { weight: "10G", price: 130.0 },
-            { weight: "20G", price: 220.0 },
-            { weight: "50G", price: 450.0 },
-            { weight: "100G", price: 850.0 },
+            { weight: "5G", price: 60.0 },
+            { weight: "10G", price: 100.0 },
+            { weight: "25G", price: 220.0 },
+            { weight: "50G", price: 400.0 },
           ],
         },
         {
@@ -658,11 +657,10 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "🍇❄️ GELONADE — CALI FLOWERS PREMIUM ❄️🍇\n\nUne sélection à l'identité fruitée, fraîche et gourmande. Gelonade évoque un univers aromatique inspiré des fruits rouges, des baies sucrées et d'une touche glacée qui rappelle les desserts fruités. 🇺🇸✨\n\n👃 Profil aromatique :\n🍇 Fruits rouges et baies\n❄️ Notes glacées et mentholées\n🍬 Douceur sucrée et candy\n🌿 Fond végétal frais\n🍦 Nuances crémeuses légères\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fruitée et glacée, suivie de notes sucrées et crémeuses. Une composition qui rappelle les desserts aux fruits rouges et les gourmandises glacées. 🍇❄️\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n❄️ Univers frais et fruité\n🍬 Signature gourmande\n\n🏆 Le verdict :\nUne identité originale qui joue sur le contraste entre fraîcheur glacée, douceur fruitée et nuances crémeuses. Gelonade est une sélection premium pour les amateurs de saveurs fruitées et rafraîchissantes. 🍇❄️✨",
           tarifs: [
-            { weight: "5G", price: 70.0 },
-            { weight: "10G", price: 130.0 },
-            { weight: "20G", price: 220.0 },
-            { weight: "50G", price: 450.0 },
-            { weight: "100G", price: 850.0 },
+            { weight: "5G", price: 60.0 },
+            { weight: "10G", price: 100.0 },
+            { weight: "25G", price: 220.0 },
+            { weight: "50G", price: 400.0 },
           ],
         },
         {
@@ -677,11 +675,10 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "🌸👑 GRANDIFLORA — CALI FLOWERS PREMIUM 👑🌸\n\nUne sélection à l'identité florale, élégante et raffinée. GrandiFlora évoque un univers aromatique sophistiqué, mêlant douceur fruitée, nuances végétales et notes gourmandes. Une inspiration californienne au caractère distingué. 🇺🇸✨\n\n👃 Profil aromatique :\n🌸 Notes florales délicates\n🍇 Fruits noirs et raisin sucré\n🍦 Nuances crémeuses et vanillées\n🌿 Fond végétal frais\n🍯 Douceur légèrement miellée\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture florale et fruitée, accompagnée de nuances sucrées et crémeuses. L'ensemble rappelle un mélange de fleurs fraîches, de fruits mûrs et de gourmandise vanillée. 🌸🍇\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🌸 Univers floral et raffiné\n✨ Signature aromatique élégante\n\n🏆 Le verdict :\nUne identité distinguée qui associe fleurs, fruits noirs et douceur crémeuse dans un univers aromatique raffiné. 🌸👑💎",
           tarifs: [
-            { weight: "5G", price: 70.0 },
-            { weight: "10G", price: 130.0 },
-            { weight: "20G", price: 220.0 },
-            { weight: "50G", price: 450.0 },
-            { weight: "100G", price: 850.0 },
+            { weight: "5G", price: 60.0 },
+            { weight: "10G", price: 100.0 },
+            { weight: "25G", price: 220.0 },
+            { weight: "50G", price: 400.0 },
           ],
         },
         /*  {
@@ -734,11 +731,10 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "🍁7️⃣ SEVEN LEAVES — CALI FLOWERS PREMIUM 7️⃣🍁\n\nUne sélection à l'identité végétale, authentique et raffinée. Seven Leaves évoque un univers aromatique naturel, mêlant fraîcheur herbacée, notes boisées et douceur fruitée. Une inspiration botanique au caractère élégant. 🇺🇸✨\n\n👃 Profil aromatique :\n🌿 Notes végétales et herbacées\n🍋 Agrumes frais et légers\n🌲 Nuances boisées\n🍯 Fond légèrement sucré\n🌸 Touches florales discrètes\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture végétale et citronnée, accompagnée de nuances boisées et florales. L'ensemble évoque un jardin aromatique, entre fraîcheur naturelle et douceur discrète. 🌿🍋\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🍁 Univers botanique et naturel\n✨ Signature végétale raffinée\n\n🏆 Le verdict :\nUne identité authentique qui associe fraîcheur herbacée, agrumes et nuances boisées dans un univers botanique élégant. 🍁7️⃣💎",
           tarifs: [
-            { weight: "5G", price: 70.0 },
-            { weight: "10G", price: 130.0 },
-            { weight: "20G", price: 220.0 },
-            { weight: "50G", price: 450.0 },
-            { weight: "100G", price: 850.0 },
+            { weight: "5G", price: 60.0 },
+            { weight: "10G", price: 100.0 },
+            { weight: "25G", price: 220.0 },
+            { weight: "50G", price: 400.0 },
           ],
         },
         {
@@ -753,11 +749,10 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "💎2️⃣2️⃣ LIL22 — CALI FLOWERS PREMIUM 2️⃣2️⃣💎\n\nUne sélection à l'identité moderne, fruitée et originale. LIL22 évoque un univers aromatique inspiré des confiseries américaines, mêlant notes candy, fruits exotiques et nuances crémeuses. 🇺🇸✨\n\n👃 Profil aromatique :\n🍬 Bonbons fruités et sucrés\n🍇 Raisin et fruits noirs\n🍊 Agrumes doux\n🍦 Nuances vanillées et crémeuses\n🌿 Fond végétal discret\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture candy et fruitée, accompagnée de nuances d'agrumes et d'une douceur crémeuse. Une inspiration moderne qui rappelle les assortiments de confiseries aux fruits. 🍬🍇\n\n🌿 Identité & sélection :\n💎 Collection Cali Flowers\n🇺🇸 Inspiration californienne\n🍬 Univers candy et gourmand\n2️⃣2️⃣ Identité moderne et distinctive\n\n🏆 Le verdict :\nUne signature colorée et contemporaine qui associe fruits sucrés, agrumes et nuances crémeuses dans un univers gourmand. 💎2️⃣2️⃣✨",
           tarifs: [
-            { weight: "5G", price: 70.0 },
-            { weight: "10G", price: 130.0 },
-            { weight: "20G", price: 220.0 },
-            { weight: "50G", price: 450.0 },
-            { weight: "100G", price: 850.0 },
+            { weight: "5G", price: 60.0 },
+            { weight: "10G", price: 100.0 },
+            { weight: "25G", price: 220.0 },
+            { weight: "50G", price: 400.0 },
           ],
         },
         /* {
@@ -816,9 +811,9 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "🍬🇺🇸 PERMANANT MAKER — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs gourmandes américaines. Permanant Maker développe une identité aromatique riche, mêlant notes candy, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍬 Notes sucrées et candy\n 🍓 Fruits rouges et baies\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant candy, fruits rouges et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands américains. 🍬🍓\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur candy, nuances fruitées et profondeur résineuse. Permanant Maker se distingue par son profil gourmand et son inspiration américaine. 🍬🇺🇸💎",
           tarifs: [
-            { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
-            { weight: "25G", price: 250.0 },
+              { weight: "5G", price: 60.0 },
+              { weight: "10G", price: 110.0 },
+              { weight: "25G", price: 250.0 },
           ],
         },
         {
@@ -834,7 +829,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "🍈🍭 MELONZ — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs gourmandes de la pastèque et du melon. MelonZ développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍈 Notes sucrées de melon\n 🍉 Pastèque fraîche et juteuse\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant melon, pastèque et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍈🍉\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MelonZ se distingue par son profil gourmand et son inspiration estivale. 🍈🍭💎",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -851,7 +846,7 @@ document.addEventListener("DOMContentLoaded", function () {
             " 🧄🧅 GMO — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil puissant et résineux, inspirée des saveurs intenses de l’ail et de l’oignon. GMO développe une identité aromatique riche, mêlant notes terreuses, touches épicées et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🧄 Notes d’ail et d’oignon\n 🌿 Fond terreux et résineux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d’une ouverture puissante et résineuse, associant ail, oignon et nuances terreuses. Des notes boisées viennent compléter cette composition, rappelant les profils intenses et authentiques. 🧄🧅\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et intense\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe puissance aromatique, nuances terreuses et profondeur résineuse. GMO se distingue par son profil intense et son inspiration authentique. 🧄🧅⛽️💎",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -868,7 +863,7 @@ document.addEventListener("DOMContentLoaded", function () {
             " 🥭🌴🏖️ Maracuya — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs tropicales. Maracuya développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥭 Notes de maracuya\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant maracuya, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🥭🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Maracuya se distingue par son profil gourmand et son inspiration tropicale. 🥭🌴🏖️💎",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -885,7 +880,7 @@ document.addEventListener("DOMContentLoaded", function () {
             " 🍑🍑 MaroccanPeach — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs marocaines. MaroccanPeach développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍑 Notes de pêche marocaine\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant pêche, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍑🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MaroccanPeach se distingue par son profil gourmand et son inspiration tropicale. 🍑🌴🏖️💎",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -902,7 +897,7 @@ document.addEventListener("DOMContentLoaded", function () {
             " 🥤🧡 FANTA — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥤 Notes d’orange et d’agrumes\n 🍬 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🥤🍊\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🥤🧡💎",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -919,7 +914,7 @@ document.addEventListener("DOMContentLoaded", function () {
             " 🍊🍒🟣✨ sb x gold cherry — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍊 Notes d’orange et d’agrumes\n 🍒 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍊🍒\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🍊🍒🟣✨",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -936,7 +931,7 @@ document.addEventListener("DOMContentLoaded", function () {
             " 🍍🥥 TropCherry — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs tropicales. TropCherry développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍍 Notes de mangue et de papaye\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant fruits exotiques, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍍🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. TropCherry se distingue par son profil gourmand et son inspiration tropicale. 🍍🥥🏖️💎",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -954,7 +949,7 @@ document.addEventListener("DOMContentLoaded", function () {
             " 🍇❄️ DULCE DE UVA — FROZEN PREMIUM ❄️🍇\n\nUne sélection Frozen à l'identité fruitée, douce et gourmande. Dulce De Uva évoque un univers aromatique inspiré des raisins mûrs, des baies sucrées et des desserts aux fruits rouges. 🇲🇦✨\n\n👃 Profil aromatique :\n🍇 Raisin noir et fruits rouges\n🍬 Douceur candy fruitée\n🍦 Fond légèrement crémeux\n🌿 Nuances végétales subtiles\n🌸 Petite touche florale\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture fruitée dominée par les raisins, accompagnée de nuances sucrées et crémeuses. L'ensemble rappelle un dessert aux fruits rouges, gourmand et raffiné. 🍇🍬\n\n❄️ Texture & présentation :\n💎 Sélection Frozen premium\n🧊 Univers frais et fruité\n🇲🇦 Inspiration marocaine\n✨ Signature douce et gourmande\n🔥 Identité aromatique expressive\n\n🏆 Le verdict :\nUne Frozen élégante qui associe douceur fruitée, nuances crémeuses et profondeur aromatique dans un univers gourmand. 🍇❄️🔥",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -971,7 +966,7 @@ document.addEventListener("DOMContentLoaded", function () {
             " 🧄🧅 GMO — FROZEN PREMIUM ❄️🧄\n\nUne sélection Frozen à l'identité puissante, résineuse et aromatique. GMO se distingue par un profil gassy et terreux, avec des nuances végétales et une texture soignée. Une signature expressive pour les amateurs de profils plus lourds et caractériels. 🇲🇦✨\n\n👃 Profil aromatique :\n🧄 Notes d’ail et d’oignon\n🌿 Fond végétal et terreux\n🔥 Nuances résineuses intenses\n❄️ Fraîcheur aromatique marquée\n🍋 Petite touche citronnée\n\n🌈 Signature aromatique :\nUn profil imaginé autour d’une ouverture gassy et résineuse, suivie de notes terreuses et végétales. Des nuances plus fraîches et légèrement citronnées viennent compléter l’ensemble, pour une identité à la fois puissante et expressive. 🧄🧅\n\n❄️ Texture & présentation :\n💎 Sélection Frozen premium\n🧊 Univers frais et résineux\n🇲🇦 Inspiration marocaine\n✨ Signature aromatique intense\n🔥 Identité gassy et caractéristique\n\n🏆 Le verdict :\nUne Frozen puissante et expressive, qui associe gassy, terreux et résineux dans une identité aromatique très marquée. 🧄🧅⛽️❄️",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -988,7 +983,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "🍊❄️ SUPERBOOF — FROZEN PREMIUM ❄️🍊\n\nUne sélection Frozen à l'identité fruitée, fraîche et moderne. SuperBoof se distingue par un profil aromatique expressif, mêlant agrumes, douceur gourmande et nuances légèrement crémeuses. Une signature lumineuse et bien travaillée pour les amateurs de profils premium. 🇲🇦✨\n\n👃 Profil aromatique :\n🍊 Orange douce et mandarine\n🍋 Zestes d’agrumes frais\n🍬 Nuances candy fruitées\n🍦 Fond crémeux et léger\n🌿 Petite touche végétale propre\n\n🌈 Signature aromatique :\nUn profil imaginé autour d’une ouverture vive et fruitée, dominée par des notes d’agrumes sucrés. Des nuances plus douces et crémeuses viennent ensuite équilibrer l’ensemble, pour une identité à la fois fraîche, gourmande et moderne. 🍊🍬\n\n❄️ Texture & présentation :\n💎 Sélection Frozen premium\n🧊 Univers frais et fruité\n🇲🇦 Inspiration marocaine\n✨ Signature propre et élégante\n🔥 Identité aromatique expressive\n\n🏆 Le verdict :\nUne Frozen lumineuse et gourmande, qui associe fraîcheur des agrumes, douceur candy et rondeur crémeuse dans une identité moderne et très agréable. 🍊❄️🔥",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -1022,7 +1017,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "⛽❄️ FROSTY — FROZEN 160/73U ❄️⛽\n\nUne sélection Frozen premium au profil gassy, frais et puissant en arômes. Frosty Diesel se distingue par une identité diesel bien marquée, une texture soignée et une belle profondeur aromatique destinée aux amateurs de profils plus lourds et caractériels. 🇺🇸🔥\n\n👃 Profil aromatique :\n⛽ Notes diesel et gassy bien présentes\n🍋 Petite touche citronnée fraîche\n🌿 Fond végétal propre\n🔥 Finition résineuse intense\n❄️ Fraîcheur aromatique marquée\n\n👅 Goût :\nEn bouche, Frosty Diesel développe une attaque riche et aromatique, dominée par des notes gassy et légèrement citronnées. Le profil reste profond, propre et long en bouche, avec une finale résineuse qui apporte beaucoup de caractère. 😮‍💨⛽\n\n❄️ Texture & qualité :\n💎 Frozen 160/73u soigneusement sélectionné\n🤲 Texture propre et agréable à travailler\n🌈 Arômes bien conservés\n☁️ Dégustation dense et savoureuse\n🔥 Profil gassy, frais et premium\n\n🏆 Le verdict :\nUne Frozen de caractère, idéale pour ceux qui aiment les profils diesel, résineux et bien marqués. Frosty Diesel combine fraîcheur, intensité aromatique et finition premium dans une sélection très solide. ⛽❄️🔥",
           tarifs: [
             { weight: "5G", price: 60.0 },
-            { weight: "10G", price: 130.0 },
+            { weight: "10G", price: 110.0 },
             { weight: "25G", price: 250.0 },
           ],
         },
@@ -1162,7 +1157,6 @@ document.addEventListener("DOMContentLoaded", function () {
         },
       ],
     },
-
     {
       id: "EXTRA",
       name: "EXTRA 🔞",
