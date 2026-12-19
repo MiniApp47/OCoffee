@@ -369,6 +369,38 @@ document.addEventListener("DOMContentLoaded", function () {
 
       products: [
         {
+          id: "Slapz 💥⛽️",
+          flag: "🇲🇦",
+          name: "Slapz 💥⛽️",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "🌟 Static Premium",
+          image: "ProductSZ.png",
+          video: "VideoSZ.mp4",
+          description:   "🌟 Static Premium",
+          tarifs: [
+            { weight: "5G", price: 70.0},
+            { weight: "10G", price: 120.0 },
+            { weight: "20G", price: 250.0 },
+          ],
+        },
+         {
+          id: "WatermelonZ🍉🍭",
+          flag: "🇲🇦",
+          name: "WatermelonZ🍉🍭",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "🌟 Static Premium",
+          image: "ProductWZ.png",
+          video: "VideoWZ.mp4",
+          description:   "🌟 Static Premium",
+          tarifs: [
+            { weight: "5G", price: 70.0},
+            { weight: "10G", price: 120.0 },
+            { weight: "20G", price: 250.0 },
+          ],
+        },
+       /*  {
           id: "92 Static 🐻",
           flag: "🇲🇦",
           name: "92 Static 🐻",
@@ -383,7 +415,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "5G", price: 70.0 },
             { weight: "10G", price: 120.0 },
           ],
-        },
+        }, */
         {
           id: "Olive Double Static 🫒",
           flag: "🇲🇦",
@@ -1031,7 +1063,7 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "Categ3X.png", // Ton image de catégorie Weed
 
       products: [
-        {
+       /*  {
           id: "SnoBalls 🍫",
           flag: "🇲🇦",
           name: "SnoBalls 🍫",
@@ -1049,7 +1081,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "50G", price: 250.0 },
             { weight: "100G", price: 400.0 },
           ],
-        },
+        }, */
         /* {
           id: "runtz",
           flag: "🇲🇦",
